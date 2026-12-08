@@ -28,21 +28,6 @@ Technologies Used
 - IDE: Visual Studio Code
 - Concepts: Data Structures and Algorithms
 
-How to Run the Project
-
-1. Download or clone this repository.
-2. Open the project in VS Code.
-3. Compile the C program:
-
-gcc main.c -o main
-
-4. Run the program:
-
-./main
-
-For Windows:
-
-main.exe
 
 Applications
 
@@ -53,7 +38,7 @@ Applications
 
 Author
 
-Akshara Sharma
+chanchal kumawat
 
 Conclusion
 
