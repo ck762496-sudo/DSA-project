@@ -1,44 +1,60 @@
-# DSA-project
-Data Structures and Algorithm project using c++
+DSA Performance Algorithm Management System
 
-he DSA Algorithm Performance System is a menu-driven C programming project that implements and compares five popular sorting algorithms.
+Project Description
 
-This project measures the performance of sorting algorithms based on:
+The DSA Performance Algorithm Management System is a C-based project designed to implement and analyze different Data Structures and Algorithms. It helps users understand and compare the performance of various algorithms based on execution time and number of operations.
 
-Number of Comparisons
-Number of Data Moves
-Execution Time
-Users can enter an array, perform individual sorting operations, and compare all five algorithms.
+Objectives
 
-Enter array elements dynamically.
-Display the original array.
-Implement five sorting algorithms.
-Display the sorted array.
-Count total comparisons.
-Count total data movements.
-Measure execution time.
-Compare the performance of all algorithms.
-Simple menu-driven interface.
+- To implement different sorting and searching algorithms.
+- To analyze algorithm performance.
+- To compare the efficiency of different algorithms.
+- To understand time complexity and algorithm behavior.
 
-Programming Language: C
-Concepts: Data Structures and Algorithms
-Libraries:
-stdio.h
-time.h
+Features
 
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
+- Linear Search
+- Binary Search
+- Performance comparison of algorithms.
 
-====================================
- DSA ALGORITHM PERFORMANCE SYSTEM
-====================================
-1. Enter Array Elements
-2. Display Original Array
-3. Bubble Sort
-4. Selection Sort
-5. Insertion Sort
-6. Quick Sort
-7. Heap Sort
-8. Compare All Algorithms
-9. Exit
+Technologies Used
 
-Enter your choice:
+- Programming Language: C
+- IDE: Visual Studio Code
+- Concepts: Data Structures and Algorithms
 
+How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project in VS Code.
+3. Compile the C program:
+
+gcc main.c -o main
+
+4. Run the program:
+
+./main
+
+For Windows:
+
+main.exe
+
+Applications
+
+- Learning and understanding DSA concepts.
+- Comparing sorting and searching algorithms.
+- Understanding time complexity.
+- Academic and practical learning.
+
+Author
+
+Akshara Sharma
+
+Conclusion
+
+This project provides a practical understanding of different algorithms and their performance. It helps students learn how algorithm efficiency can be measured and compared.
